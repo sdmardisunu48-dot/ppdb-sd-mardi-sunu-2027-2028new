@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087f8c">
+  <title>SD Mardi Sunu | PPDB 2027/2028</title>
+  <style>
+    :root{--teal:#087f8c;--teal2:#0da6a6;--yellow:#ffd166;--ink:#173042;--muted:#64748b;--paper:#f4fbfb;--white:#fff;--line:#dbe8eb}
+    *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.topbar{background:#075e68;color:#fff;font-size:14px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #17304212}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800}.brand img{width:52px;height:52px}.brand small{display:block;color:var(--muted);font-weight:500}
+    nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;font-weight:700;font-size:14px}.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;background:var(--teal);color:white;text-decoration:none;font-weight:700;cursor:pointer}
+    .btn.yellow{background:var(--yellow);color:#493b12}.hero{padding:68px 0 58px;background:linear-gradient(120deg,#e0f7f5,#fff7df);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{display:inline-block;background:#d0f1ed;color:#06636b;padding:7px 13px;border-radius:30px;font-size:13px;font-weight:800}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:18px 0;color:#064f59}h2{font-size:30px;line-height:1.2;margin:0 0 14px}p{margin:0 0 16px}.hero p{font-size:18px;color:#45616b;max-width:620px}
+    .hero-art{background:#fff;border-radius:28px;padding:24px;box-shadow:0 18px 45px #075e6818;text-align:center}.hero-art img{width:min(100%,280px);height:auto}.hero-art strong{display:block;font-size:20px;color:var(--teal)}
+    section{padding:62px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 30px}.section-head p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #17304208}.card .emoji{font-size:30px}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0}
+    .about{background:#eaf7f6}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.placeholder{min-height:230px;border:2px dashed #91c9c7;border-radius:20px;display:grid;place-items:center;text-align:center;padding:24px;color:#47777a;background:#f7ffff}
+    .form-section{background:#fff}.form-layout{display:grid;grid-template-columns:1fr .72fr;gap:24px;align-items:start}.form-card{background:#f8fcfc;border:1px solid var(--line);border-radius:20px;padding:26px}
+    label{display:block;font-weight:700;font-size:14px;margin:13px 0 6px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd9df;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #8ad5d0;border-color:var(--teal)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.check{display:flex;align-items:flex-start;gap:9px;margin:16px 0;font-size:13px;color:#536773}.check input{width:auto;margin-top:5px}.hint{font-size:13px;color:var(--muted)}
+    .notice{padding:16px;border-radius:14px;background:#fff5d9;border:1px solid #f5dfa0;color:#66521b;font-size:14px;margin:14px 0}
+    .status-box{margin-top:20px;border-top:1px solid var(--line);padding-top:20px}.result{padding:13px;border-radius:10px;margin-top:12px;display:none}.result.ok{display:block;background:#e4f7eb;color:#17623b}.result.err{display:block;background:#fff0ed;color:#9b2c1d}
+    footer{background:#073f49;color:#e6f5f5;padding:34px 0}footer a{color:#fff}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:780px){.hero-grid,.about-grid,.form-layout{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}nav{gap:10px}nav a:not(.btn){display:none}.hero{padding:46px 0}}
+    @media(max-width:520px){.cards,.two{grid-template-columns:1fr}.nav{align-items:flex-start}.brand{font-size:14px}.brand img{width:44px;height:44px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Jl. Pasar Kembang No. 89–91, Surabaya</span><span>WhatsApp: 0857-0710-5625</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#beranda"><img src="logo.svg" alt="Logo SD Mardi Sunu"><span>SD MARDI SUNU<small>Penerimaan Peserta Didik Baru</small></span></a>
+    <nav><a href="#tentang">Tentang</a><a href="#layanan">Keunggulan</a><a href="#kontak">Kontak</a><a class="btn" href="#ppdb">Daftar PPDB</a></nav>
+  </div></header>
+
+  <main>
+    <section class="hero" id="beranda"><div class="wrap hero-grid">
+      <div><span class="eyebrow">TAHUN AJARAN 2027/2028</span><h1>Tempat Tumbuh, Belajar, dan Berprestasi.</h1>
+        <p>Selamat datang di website SD Mardi Sunu. Mari menjadi bagian dari lingkungan belajar yang mendukung rasa ingin tahu, karakter baik, dan potensi setiap anak.</p>
+        <a class="btn yellow" href="#ppdb">Mulai Pendaftaran</a>
+      </div>
+      <div class="hero-art"><img src="logo.svg" alt="Ilustrasi identitas SD Mardi Sunu"><strong>PPDB SD MARDI SUNU</strong><span>Tahun Ajaran 2027/2028</span></div>
+    </div></section>
+
+    <section id="tentang"><div class="wrap about-grid">
+      <div><h2>Mengenal SD Mardi Sunu</h2><p>SD Mardi Sunu berkomitmen mendampingi peserta didik dalam proses belajar yang aman, menyenangkan, dan bermakna.</p>
+        <div class="notice"><strong>Informasi sekolah:</strong> Silakan lengkapi bagian ini dengan sejarah, visi, misi, nama kepala sekolah, NPSN, akreditasi, dan informasi resmi sekolah sebelum website dipublikasikan.</div>
+      </div>
+      <div class="placeholder">Area foto sekolah atau kegiatan belajar<br><span class="hint">Ganti area ini dengan foto resmi sekolah.</span></div>
+    </div></section>
+
+    <section id="layanan" class="about"><div class="wrap"><div class="section-head"><h2>Belajar dan Bertumbuh Bersama</h2><p>Konten berikut merupakan contoh tampilan dan perlu disesuaikan dengan kondisi nyata sekolah.</p></div>
+      <div class="cards">
+        <article class="card"><div class="emoji">📚</div><h3>Pembelajaran</h3><p>Pengalaman belajar yang mendorong literasi, numerasi, kreativitas, dan rasa ingin tahu.</p></article>
+        <article class="card"><div class="emoji">🌱</div><h3>Penguatan Karakter</h3><p>Membangun kebiasaan positif, tanggung jawab, kepedulian, dan kerja sama.</p></article>
+        <article class="card"><div class="emoji">🎨</div><h3>Pengembangan Potensi</h3><p>Ruang bagi peserta didik untuk mengenali minat dan mengembangkan bakat.</p></article>
+      </div>
+    </div></section>
+
+    <section id="ppdb" class="form-section"><div class="wrap">
+      <div class="section-head"><span class="eyebrow">PENDAFTARAN ONLINE</span><h2>Formulir PPDB 2027/2028</h2><p>Isi data dengan benar. Petugas sekolah akan melakukan verifikasi dan menghubungi orang tua/wali melalui nomor yang dicantumkan.</p></div>
+      <div class="form-layout">
+        <div class="form-card">
+          <form id="ppdbForm">
+            <div class="two"><div><label for="nama">Nama calon peserta didik *</label><input id="nama" name="nama" maxlength="100" required autocomplete="name"></div>
+            <div><label for="jk">Jenis kelamin *</label><select id="jk" name="jk" required><option value="">Pilih</option><option>Laki-laki</option><option>Perempuan</option></select></div></div>
+            <div class="two"><div><label for="tglLahir">Tanggal lahir *</label><input id="tglLahir" name="tglLahir" type="date" required></div>
+            <div><label for="asal">Asal TK/PAUD (jika ada)</label><input id="asal" name="asal" maxlength="120"></div></div>
+            <label for="wali">Nama orang tua/wali *</label><input id="wali" name="wali" maxlength="100" required>
+            <div class="two"><div><label for="wa">Nomor WhatsApp aktif *</label><input id="wa" name="wa" type="tel" inputmode="tel" maxlength="20" placeholder="Contoh: 081234567890" required></div>
+            <div><label for="email">Email (opsional)</label><input id="email" name="email" type="email" maxlength="120"></div></div>
+            <label for="alamat">Alamat domisili *</label><textarea id="alamat" name="alamat" rows="3" maxlength="300" required></textarea>
+            <label for="catatan">Catatan (opsional)</label><textarea id="catatan" name="catatan" rows="2" maxlength="300"></textarea>
+            <input type="text" name="website" id="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px">
+            <div class="check"><input type="checkbox" id="consent" required><label for="consent" style="margin:0;font-weight:400">Saya menyatakan data yang diisi benar dan menyetujui penggunaan data ini untuk proses PPDB SD Mardi Sunu 2027/2028.</label></div>
+            <p class="hint">Jangan mengirim NIK, nomor KK, foto, atau dokumen sensitif melalui formulir ini.</p>
+            <button class="btn" id="submitBtn" type="submit">Kirim Pendaftaran</button>
+            <div id="submitResult" class="result" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+        <aside class="form-card">
+          <h3>Informasi Pendaftaran</h3>
+          <p>Jadwal, persyaratan, kuota, dan biaya PPDB akan diumumkan melalui kanal resmi sekolah.</p>
+          <div class="notice">Lengkapi jadwal dan persyaratan resmi PPDB di bagian ini sebelum formulir dibuka untuk masyarakat.</div>
+          <p><strong>Butuh bantuan?</strong><br>WhatsApp: <a href="https://wa.me/6285707105625" target="_blank" rel="noopener">0857-0710-5625</a></p>
+          <div class="status-box"><h3>Cek Status Pendaftaran</h3>
+            <p class="hint">Masukkan nomor pendaftaran dan 4 digit terakhir WhatsApp orang tua/wali.</p>
+            <label for="regNo">Nomor pendaftaran</label><input id="regNo" placeholder="Contoh: MS2728-ABC123">
+            <label for="last4">4 digit terakhir WhatsApp</label><input id="last4" inputmode="numeric" maxlength="4" placeholder="1234">
+            <button class="btn" id="checkBtn" type="button">Cek Status</button>
+            <div id="statusResult" class="result" role="status" aria-live="polite"></div>
+          </div>
+        </aside>
+      </div>
+    </div></section>
+  </main>
+
+  <footer id="kontak"><div class="wrap foot"><div><strong>SD MARDI SUNU</strong><p>Jl. Pasar Kembang No. 89–91, Surabaya</p></div><div><strong>Kontak PPDB</strong><p><a href="https://wa.me/6285707105625" target="_blank" rel="noopener">WhatsApp 0857-0710-5625</a></p><p>© SD Mardi Sunu — PPDB 2027/2028</p></div></div></footer>
+
+<script>
+  // Ganti dengan URL Web App Google Apps Script yang berakhiran /exec.
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyo3X1_-SFI8CnhtbqLmh3YUlOoU7AZdAaA5QyeZ6_OSl_FXrYpzmygKw2atDytQwNn/exec";
+
+  const $ = (id) => document.getElementById(id);
+  const ready = () => SCRIPT_URL.startsWith("https://script.google.com/") && SCRIPT_URL.endsWith("/exec");
+  function showResult(el, message, ok=false){el.className="result "+(ok?"ok":"err");el.textContent=message;}
+
+  $("ppdbForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const result = $("submitResult"), btn = $("submitBtn");
+    if (!ready()){showResult(result,"Website belum terhubung ke Google Apps Script. Hubungi pengelola website.");return;}
+    if ($("website").value) return;
+    const payload = Object.fromEntries(new FormData(event.currentTarget).entries());
+    payload.action = "register";
+    btn.disabled = true; btn.textContent = "Mengirim...";
+    try {
+      // mode no-cors diperlukan untuk pengiriman sederhana ke Apps Script.
+      // Browser tidak mengizinkan halaman membaca responsnya; nomor pendaftaran
+      // dan keberhasilan penyimpanan perlu dikonfirmasi melalui Google Sheet.
+      await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+      showResult(result,"Permintaan telah dikirim. Karena pembatasan akses lintas situs, website tidak dapat membaca konfirmasi server. Simpan nomor WhatsApp Anda dan hubungi sekolah bila belum menerima nomor pendaftaran.",true);
+      event.currentTarget.reset();
+    } catch(error) {
+      showResult(result,"Pengiriman gagal. Periksa koneksi internet atau hubungi sekolah melalui WhatsApp.");
+    } finally {btn.disabled=false;btn.textContent="Kirim Pendaftaran";}
+  });
+
+  $("checkBtn").addEventListener("click", () => {
+    const out=$("statusResult"), reg=$("regNo").value.trim(), last4=$("last4").value.trim();
+    if(!ready()){showResult(out,"Website belum terhubung ke backend Google Apps Script.");return;}
+    if(!reg || !/^[0-9]{4}$/.test(last4)){showResult(out,"Isi nomor pendaftaran dan 4 digit terakhir WhatsApp dengan benar.");return;}
+    showResult(out,"Memeriksa status...",true);
+    const callback="ppdbStatus_"+Date.now();
+    window[callback]=(data)=>{
+      delete window[callback];script.remove();
+      if(data && data.ok) showResult(out,"Status: "+data.status+(data.catatan?" | Catatan: "+data.catatan:""),true);
+      else showResult(out,(data&&data.message)||"Data tidak ditemukan. Periksa kembali nomor pendaftaran dan nomor WhatsApp.");
+    };
+    const script=document.createElement("script");
+    script.src=SCRIPT_URL+"?action=status&reg="+encodeURIComponent(reg)+"&last4="+encodeURIComponent(last4)+"&callback="+callback;
+    script.onerror=()=>{delete window[callback];script.remove();showResult(out,"Tidak dapat menghubungi server. Coba kembali beberapa saat lagi.");};
+    document.body.appendChild(script);
+  });
+</script>
+</body>
+</html>
