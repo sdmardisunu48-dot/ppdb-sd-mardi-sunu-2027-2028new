@@ -102,7 +102,7 @@
 
 <script>
   // Ganti dengan URL Web App Google Apps Script yang berakhiran /exec.
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyo3X1_-SFI8CnhtbqLmh3YUlOoU7AZdAaA5QyeZ6_OSl_FXrYpzmygKw2atDytQwNn/exec";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxYQ3ZZe72H41lRMVqnIF9vs59wGx6fdlrozWNAADO8HGlojfVB8sxBfcn60lK0sYjE/exec";
 
   const $ = (id) => document.getElementById(id);
   const ready = () => SCRIPT_URL.startsWith("https://script.google.com/") && SCRIPT_URL.endsWith("/exec");
@@ -110,22 +110,43 @@
 
   $("ppdbForm").addEventListener("submit", async (event) => {
     event.preventDefault();
+    const form = event.currentTarget;
     const result = $("submitResult"), btn = $("submitBtn");
-    if (!ready()){showResult(result,"Website belum terhubung ke Google Apps Script. Hubungi pengelola website.");return;}
+    if (!ready()) {
+      showResult(result,"Website belum terhubung ke Google Apps Script. Hubungi pengelola website.");
+      return;
+    }
     if ($("website").value) return;
-    const payload = Object.fromEntries(new FormData(event.currentTarget).entries());
+
+    const payload = Object.fromEntries(new FormData(form).entries());
     payload.action = "register";
-    btn.disabled = true; btn.textContent = "Mengirim...";
+    btn.disabled = true;
+    btn.textContent = "Mengirim...";
+    showResult(result,"Mengirim permintaan pendaftaran...",true);
+
     try {
-      // mode no-cors diperlukan untuk pengiriman sederhana ke Apps Script.
-      // Browser tidak mengizinkan halaman membaca responsnya; nomor pendaftaran
-      // dan keberhasilan penyimpanan perlu dikonfirmasi melalui Google Sheet.
-      await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-      showResult(result,"Permintaan telah dikirim. Karena pembatasan akses lintas situs, website tidak dapat membaca konfirmasi server. Simpan nomor WhatsApp Anda dan hubungi sekolah bila belum menerima nomor pendaftaran.",true);
-      event.currentTarget.reset();
-    } catch(error) {
-      showResult(result,"Data Telah Terkirim.");
-    } finally {btn.disabled=false;btn.textContent="Kirim Pendaftaran";}
+      // no-cors membuat browser tidak dapat membaca balasan server.
+      // Promise fetch yang selesai hanya berarti permintaan terkirim dari browser,
+      // bukan bukti bahwa Apps Script berhasil menyimpan data.
+      await fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {"Content-Type":"text/plain;charset=utf-8"},
+        body: JSON.stringify(payload)
+      });
+      showResult(result,
+        "Permintaan sudah dikirim dari browser. Petugas akan memeriksa data di sistem. Simpan nomor WhatsApp Anda; jika belum menerima nomor pendaftaran, hubungi sekolah.",
+        true
+      );
+      form.reset();
+    } catch (error) {
+      showResult(result,
+        "Browser gagal mengirim permintaan. Periksa koneksi internet lalu coba kembali. Jika baris data sudah muncul di Spreadsheet, jangan kirim ulang agar tidak terjadi pendaftaran ganda."
+      );
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Kirim Pendaftaran";
+    }
   });
 
   $("checkBtn").addEventListener("click", () => {
