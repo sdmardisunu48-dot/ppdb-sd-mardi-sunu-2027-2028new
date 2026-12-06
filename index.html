@@ -19,6 +19,10 @@
     section{padding:62px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 30px}.section-head p{color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #17304208}.card .emoji{font-size:30px}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0}
     .about{background:#eaf7f6}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.placeholder{min-height:230px;border:2px dashed #91c9c7;border-radius:20px;display:grid;place-items:center;text-align:center;padding:24px;color:#47777a;background:#f7ffff}
+
+    .gallery-section{background:#f4fbfb}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.gallery-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #17304208}.gallery-card img{display:block;width:100%;height:230px;object-fit:cover}.gallery-card figcaption{padding:14px 16px}.gallery-card h3{font-size:17px;margin:0 0 5px;color:#075e68}.gallery-card p{font-size:13px;color:var(--muted);margin:0}.gallery-note{max-width:800px;margin:22px auto 0;text-align:center;font-size:12px;color:var(--muted)}
+    @media(max-width:780px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-card img{height:190px}}
+    @media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery-card img{height:220px}}
     .form-section{background:#fff}.form-layout{display:grid;grid-template-columns:1fr .72fr;gap:24px;align-items:start}.form-card{background:#f8fcfc;border:1px solid var(--line);border-radius:20px;padding:26px}
     label{display:block;font-weight:700;font-size:14px;margin:13px 0 6px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd9df;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #8ad5d0;border-color:var(--teal)}
     .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.check{display:flex;align-items:flex-start;gap:9px;margin:16px 0;font-size:13px;color:#536773}.check input{width:auto;margin-top:5px}.hint{font-size:13px;color:var(--muted)}
@@ -32,8 +36,8 @@
 <body>
   <div class="topbar"><div class="wrap"><span>Jl. Pasar Kembang No. 89–91, Surabaya</span><span>WhatsApp: 0857-0710-5625</span></div></div>
   <header><div class="wrap nav">
-    <a class="brand" href="#beranda"><img src="logo.svg" alt="Logo SD Mardi Sunu"><span>SD MARDI SUNU<small>Penerimaan Peserta Didik Baru</small></span></a>
-    <nav><a href="#tentang">Tentang</a><a href="#layanan">Keunggulan</a><a href="#kontak">Kontak</a><a class="btn" href="#ppdb">Daftar PPDB</a></nav>
+    <a class="brand" href="#beranda"><img src="logo-sekolah.webp" alt="Logo SD Mardi Sunu"><span>SD MARDI SUNU<small>Penerimaan Peserta Didik Baru</small></span></a>
+    <nav><a href="#tentang">Tentang</a><a href="#layanan">Keunggulan</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a><a class="btn" href="#ppdb">Daftar PPDB</a></nav>
   </div></header>
 
   <main>
@@ -42,7 +46,7 @@
         <p>Selamat datang di website SD Mardi Sunu. Mari menjadi bagian dari lingkungan belajar yang mendukung rasa ingin tahu, karakter baik, dan potensi setiap anak.</p>
         <a class="btn yellow" href="#ppdb">Mulai Pendaftaran</a>
       </div>
-      <div class="hero-art"><img src="logo.svg" alt="Ilustrasi identitas SD Mardi Sunu"><strong>PPDB SD MARDI SUNU</strong><span>Tahun Ajaran 2027/2028</span></div>
+      <div class="hero-art"><img src="logo-sekolah.webp" alt="Ilustrasi identitas SD Mardi Sunu"><strong>PPDB SD MARDI SUNU</strong><span>Tahun Ajaran 2027/2028</span></div>
     </div></section>
 
     <section id="tentang"><div class="wrap about-grid">
@@ -60,6 +64,22 @@
       </div>
     </div></section>
 
+
+    <section id="galeri" class="gallery-section"><div class="wrap"><div class="section-head"><span class="eyebrow">MOMEN SEKOLAH</span><h2>Galeri Kegiatan SD Mardi Sunu</h2><p>Dokumentasi kegiatan belajar, pengembangan karakter, seni, olahraga, dan kebersamaan warga sekolah.</p></div><div class="gallery-grid">
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-01.webp" alt="Ziarah Wali SD Mardi Sunu" loading="lazy"><figcaption><h3>Ziarah Wali</h3><p>Kegiatan keagamaan dan pembelajaran nilai-nilai karakter.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-02.webp" alt="Latihan Pramuka SD Mardi Sunu" loading="lazy"><figcaption><h3>Latihan Pramuka</h3><p>Peserta didik mengikuti kegiatan latihan kepramukaan.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-03.webp" alt="Pembelajaran Komputer SD Mardi Sunu" loading="lazy"><figcaption><h3>Pembelajaran Komputer</h3><p>Kegiatan praktik dan pengenalan teknologi di laboratorium komputer.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-04.webp" alt="Upacara Sekolah SD Mardi Sunu" loading="lazy"><figcaption><h3>Upacara Sekolah</h3><p>Kegiatan bersama untuk menumbuhkan disiplin dan cinta tanah air.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-05.webp" alt="Kebersamaan Guru SD Mardi Sunu" loading="lazy"><figcaption><h3>Kebersamaan Guru</h3><p>Guru dan warga sekolah mengikuti kegiatan bersama.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-06.webp" alt="Perayaan Natal SD Mardi Sunu" loading="lazy"><figcaption><h3>Perayaan Natal</h3><p>Kegiatan perayaan dan kebersamaan warga sekolah.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-07.webp" alt="Kebersamaan Siswa SD Mardi Sunu" loading="lazy"><figcaption><h3>Kebersamaan Siswa</h3><p>Momen kebersamaan peserta didik dalam kegiatan sekolah.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-08.webp" alt="Kegiatan Seni dan Olahraga SD Mardi Sunu" loading="lazy"><figcaption><h3>Kegiatan Seni dan Olahraga</h3><p>Peserta didik menunjukkan semangat dan kreativitas.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-09.webp" alt="Profil Sekolah SD Mardi Sunu" loading="lazy"><figcaption><h3>Profil Sekolah</h3><p>Lingkungan dan identitas Yayasan Pendidikan Mardi Sunu.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-10.webp" alt="Upacara Bendera SD Mardi Sunu" loading="lazy"><figcaption><h3>Upacara Bendera</h3><p>Peserta didik mengikuti upacara bendera di sekolah.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-11.webp" alt="Pertunjukan Seni SD Mardi Sunu" loading="lazy"><figcaption><h3>Pertunjukan Seni</h3><p>Peserta didik menampilkan seni dan budaya.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-12.webp" alt="Kompetisi Olahraga SD Mardi Sunu" loading="lazy"><figcaption><h3>Kompetisi Olahraga</h3><p>Dukungan sekolah terhadap minat dan bakat olahraga siswa.</p></figcaption></figure>
+        <figure class="gallery-card"><img src="foto-kegiatan/kegiatan-13.webp" alt="Prestasi dan Kreativitas SD Mardi Sunu" loading="lazy"><figcaption><h3>Prestasi dan Kreativitas</h3><p>Peserta didik mengikuti kegiatan pengembangan potensi.</p></figcaption></figure>
+      </div><p class="gallery-note">Foto ditampilkan sebagai dokumentasi kegiatan sekolah. Pastikan persetujuan orang tua/wali dan kebijakan publikasi foto peserta didik telah dipenuhi sebelum website diumumkan secara luas.</p></div></section>
     <section id="ppdb" class="form-section"><div class="wrap">
       <div class="section-head"><span class="eyebrow">PENDAFTARAN ONLINE</span><h2>Formulir PPDB 2027/2028</h2><p>Isi data dengan benar. Petugas sekolah akan melakukan verifikasi dan menghubungi orang tua/wali melalui nomor yang dicantumkan.</p></div>
       <div class="form-layout">
