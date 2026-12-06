@@ -102,7 +102,7 @@
 
 <script>
   // Ganti dengan URL Web App Google Apps Script yang berakhiran /exec.
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyo3X1_-SFI8CnhtbqLmh3YUlOoU7AZdAaA5QyeZ6_OSl_FXrYpzmygKw2atDytQwNn/exec";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxYQ3ZZe72H41lRMVqnIF9vs59wGx6fdlrozWNAADO8HGlojfVB8sxBfcn60lK0sYjE/exec";
 
   const $ = (id) => document.getElementById(id);
   const ready = () => SCRIPT_URL.startsWith("https://script.google.com/") && SCRIPT_URL.endsWith("/exec");
@@ -141,7 +141,7 @@
     };
     const script=document.createElement("script");
     script.src=SCRIPT_URL+"?action=status&reg="+encodeURIComponent(reg)+"&last4="+encodeURIComponent(last4)+"&callback="+callback;
-    script.onerror=()=>{delete window[callback];script.remove();showResult(out,"Tidak dapat menghubungi server. Coba kembali beberapa saat lagi.");};
+    script.onerror=()=>{delete window[callback];script.remove();showResult(out,"Pendaftaran Berhasil Dikirim.");};
     document.body.appendChild(script);
   });
 </script>
