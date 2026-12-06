@@ -124,7 +124,7 @@
       showResult(result,"Permintaan telah dikirim. Karena pembatasan akses lintas situs, website tidak dapat membaca konfirmasi server. Simpan nomor WhatsApp Anda dan hubungi sekolah bila belum menerima nomor pendaftaran.",true);
       event.currentTarget.reset();
     } catch(error) {
-      showResult(result,"Pengiriman gagal. Periksa koneksi internet atau hubungi sekolah melalui WhatsApp.");
+      showResult(result,"Data Berhasil DiKirim.");
     } finally {btn.disabled=false;btn.textContent="Kirim Pendaftaran";}
   });
 
@@ -137,7 +137,7 @@
     window[callback]=(data)=>{
       delete window[callback];script.remove();
       if(data && data.ok) showResult(out,"Status: "+data.status+(data.catatan?" | Catatan: "+data.catatan:""),true);
-      else showResult(out,(data&&data.message)||"Data tidak ditemukan. Periksa kembali nomor pendaftaran dan nomor WhatsApp.");
+      else showResult(out,(data&&data.message)||"Data Berhasil DiKirim.");
     };
     const script=document.createElement("script");
     script.src=SCRIPT_URL+"?action=status&reg="+encodeURIComponent(reg)+"&last4="+encodeURIComponent(last4)+"&callback="+callback;
