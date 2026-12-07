@@ -1,0 +1,5 @@
+<div class="gallery-grid">
+  <figure class="gallery-card">
+    <img data-photo="kegiatan-01" src="foto-kegiatan/kegiatan-01.webp" alt="Ziarah Wali SD Mardi Sunu" loading="lazy">
+    <figcaption><h3>Ziarah Wali</h3><p>Kegiatan keagamaan dan pembelajaran karakter.</p></figcaption>
+  </figure>
